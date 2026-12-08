@@ -1,0 +1,21 @@
+Last updated 8 December 2026
+
+These terms govern your use of W Mac Utilities, provided by Wynn Solutions Myanmar.
+
+Using the app
+You may install and use the app for personal or work purposes, subject to these terms and applicable law. Wynn Solutions Myanmar retains its rights in the app and its branding. Third-party components remain subject to their own licenses.
+
+Recording and sharing
+You are responsible for what you capture, record, translate, save, or share, and for obtaining any required permission or consent. Respect copyright, confidentiality, and the privacy of people whose screen content, voice, or image may be captured. Your content remains yours or belongs to its existing rights holders. Your use of the app does not transfer ownership to Wynn Solutions Myanmar.
+
+Accuracy and availability
+Review captures, OCR results, translations, and exported files before relying on or sharing them. Keep copies of important files. Recognition and translation can contain errors, and some features depend on macOS permissions, compatible hardware, or the availability of Apple services.
+
+Updates and external services
+Some versions offer updates. Updated versions may include revised terms, which will be made available in the app or through the developer website. Third-party services you choose to use, including sharing and contribution services, have their own terms.
+
+Warranties and liability
+To the extent permitted by applicable law, the app is provided as is without warranties. Wynn Solutions Myanmar is not responsible for indirect or consequential losses arising from use of the app where the law allows that limitation. These terms do not limit any rights or remedies that applicable law makes mandatory.
+
+Contact
+For questions about these terms, use the Support link in Settings → About.

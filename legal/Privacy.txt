@@ -1,0 +1,18 @@
+Last updated 8 December 2026
+
+Wynn Solutions Myanmar develops W Mac Utilities. This policy describes how the macOS app handles your information.
+
+Captures and files
+When you use capture controls and grant the required macOS permissions, the app can capture a selected screen area, display, or window. Screen recordings may include system audio, microphone audio, or a webcam overlay, depending on the options you enable. Screenshots, imported images, and recordings are processed on your Mac. Recording and export operations may create temporary local files. Saved exports go to the location you choose.
+
+Text recognition and translation
+Apple Vision reads text from images on your Mac. Apple Translation processes original and translated text on your Mac. macOS may download language models from Apple. Apple says its Translation framework may report usage and performance metrics, such as the app identifier and language pair, without including the text. Apple handles those services under its privacy policy.
+
+Preferences and diagnostics
+The app stores preferences such as shortcuts, export locations, and the floating Translate button setting on your Mac. When macOS provides crash diagnostics, the app keeps up to ten recent crash reports in its local Application Support folder. Reports can contain technical details such as app version and stack traces. You can export the latest report from Settings → About and review it before sharing. The app does not automatically send those reports to Wynn Solutions Myanmar.
+
+Updates and sharing
+In builds with automatic updates configured, Sparkle contacts the update host when a check or download runs. The host receives information needed to serve the request, such as your IP address and app version. Copy places the selected content on the macOS clipboard. When you choose Share or open an external support or contribution link, the selected service handles what you send or provide under its own privacy policy. The app does not require a Wynn Solutions Myanmar account or upload your captures or text to Wynn Solutions Myanmar for processing.
+
+Support and your choices
+If you contact support, Wynn Solutions Myanmar uses the information you provide to respond and investigate your request. You can manage capture permissions in macOS System Settings and delete saved files or local crash reports from your Mac. For privacy questions or requests about information you sent to support, use the Support link in Settings → About.
